@@ -1,2 +1,27 @@
-# Snake_Game
-A classic Snake Game built in Java using Swing. Control the snake with arrow keys, eat food to grow, and avoid crashing into walls or yourself. The game features smooth controls, score tracking, and dynamic food placement. Utilizes OOP, event handling, and 2D graphics for a fun arcade experience.
+# 🐍 Snake Game (Java Swing)
+
+A classic **Snake Game** developed using **Java & Swing GUI**.  
+Control the snake, eat the food, grow longer, and try to score as high as possible without hitting the walls or yourself.
+
+---
+
+## 🎮 Game Preview
+
+### 🖼️ Gameplay Screenshot
+![Snake Game Screenshot](Gameplay_Screenshot/demo.png) 
+
+---
+
+## 📂 Project File Structure
+
+```text
+SnakeGame/
+├── .idea/                 # IntelliJ settings (hidden)
+├── out/                   # Compiled class files
+├── icons/                 # Game assets (images, icons)
+│   ├── snake_head.png
+│   └── food.png
+├── Gameplay_Screenshot/   # Project demo images
+├── Snake_Gamess.java      # Main Frame/Window Class
+├── Snakess.java           # Game Logic Class
+└── README.md              # Project documentation
